@@ -243,9 +243,9 @@ resulting metrics.
 
 ## 👨‍💻 Author
 
-**Sandeep Y G**
+**Shashank V**
 
--   GitHub: [@sandeep52003](https://github.com/sandeep52003)
+-   GitHub: [@ShashankV2k3](https://github.com/ShashankV2k3)
 
 ## 📄 License
 
