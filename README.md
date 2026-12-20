@@ -83,7 +83,7 @@ rainfall_prediction-GreenAI/
 ### 1. Clone the repository
 
 ``` bash
-git clone https://github.com/sandeep52003/rainfall_prediction-GreenAI.git
+git clone https://github.com/ShashankV2k3/rainfall_prediction-GreenAI.git
 cd rainfall_prediction-GreenAI
 ```
 
